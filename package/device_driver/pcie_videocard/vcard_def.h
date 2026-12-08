@@ -16,6 +16,7 @@
 
 #define VCARD_DEFAULT_VENDOR_ID             0x0326
 #define VCARD_DEFAULT_DEVICE_ID             0x1424
+#define VCARD_X1_DEVICE_ID                  0x1217
 
 #define VCARD_DRV_MODULE_NAME               "vcard"     // 内核模块名
 #define VCARD_DEV_NODE_NAME                 "vcard"     // 设备节点名前缀
