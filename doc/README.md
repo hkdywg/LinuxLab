@@ -21,6 +21,7 @@
 | [RT-Thread-Source-Notes](https://gitee.com/hkdywg/RT-Thread-Source-Notes) | RT-Thread 实时操作系统源码学习笔记 |
 | [e200_opensource](https://gitee.com/hkdywg/e200_opensource) | 蜂鸟 E200 开源 RISC-V 处理器核心 |
 | [arccore](https://gitee.com/hkdywg/arccore) | ARC 处理器核心相关资料与代码 |
+| [pci-express-technology-3.0-chinese](https://gitee.com/hkdywg/pci-express-technology-3.0-chinese) | PCIE规范解读 |
 
 ## 🐧 Linux 内核 & 驱动
 
